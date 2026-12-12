@@ -435,3 +435,9 @@ Aim for 70%+ test coverage. Test critical paths and error handling.
 - **Secrets**: Never commit API keys (use environment variables)
 - **Paths**: Use relative paths for all project files
 - **Backwards compatibility**: Don't break existing component installations
+
+## Seguridad (12-dic-2026)
+
+- **Qué cambió:** la rama por defecto (main) de este repositorio quedó protegida en GitHub con una regla clásica de protección de rama. La regla impide el force-push y el borrado de main, y se aplica también a los administradores. No exige revisiones ni checks obligatorios, así que el push normal, los PR y las fusiones siguen funcionando igual que antes, también desde Claude Code y los agentes en la nube.
+- **Por qué:** auditoría de solo lectura del bot Guardián de Seguridad (12-dic-2026, 8:44–8:53), aprobada por Germán el 12-dic-2026 a las 8:58 (hora de Bogotá): «Si no rompe nada, adelante, y hay que contarle a Claude».
+- **Regla:** no quitar ni debilitar esta protección sin el OK de Germán.
